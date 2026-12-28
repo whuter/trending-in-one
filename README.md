@@ -24,12 +24,59 @@
 ## 今日头条热搜
 
 <!-- BEGIN TOUTIAO -->
-<!-- 最后更新时间 Mon Dec 28 2026 09:49:44 GMT+0800 (China Standard Time) -->
-1. [加共体对美国军事威胁古巴表示关切](https://so.toutiao.com/search?keyword=加共体对美国军事威胁古巴表示关切)
+<!-- 最后更新时间 Mon Dec 28 2026 17:01:05 GMT+0800 (China Standard Time) -->
+1. [美国出动F-35战机打击古巴](https://so.toutiao.com/search?keyword=美国出动F-35战机打击古巴)
 1. [特朗普：所有人都视台湾为中国一部分](https://so.toutiao.com/search?keyword=特朗普：所有人都视台湾为中国一部分)
-1. [前11个月 高技术产业引资同比增长26.5%](https://so.toutiao.com/search?keyword=前11个月%20高技术产业引资同比增长26.5%)
+1. [政策“含金量”提升发展获得感](https://so.toutiao.com/search?keyword=政策“含金量”提升发展获得感)
+1. [特朗普发多张疑似古巴哈瓦那港照片](https://so.toutiao.com/search?keyword=特朗普发多张疑似古巴哈瓦那港照片)
 1. [海南省长：必须查清谁在通风报信](https://so.toutiao.com/search?keyword=海南省长：必须查清谁在通风报信)
+1. [李柯回应马斯克曾嘲笑比亚迪](https://so.toutiao.com/search?keyword=李柯回应马斯克曾嘲笑比亚迪)
+1. [专家解读美军打击古巴](https://so.toutiao.com/search?keyword=专家解读美军打击古巴)
+1. [外交部：美方应当慎重处理台湾问题](https://so.toutiao.com/search?keyword=外交部：美方应当慎重处理台湾问题)
+1. [中国高铁第一大省又易主了](https://so.toutiao.com/search?keyword=中国高铁第一大省又易主了)
+1. [特朗普称古巴所有进攻性武器均被摧毁](https://so.toutiao.com/search?keyword=特朗普称古巴所有进攻性武器均被摧毁)
+1. [老人每月可领数千元生活补助？假的](https://so.toutiao.com/search?keyword=老人每月可领数千元生活补助？假的)
+1. [399元1个的苹果是“皇帝的新衣”吗](https://so.toutiao.com/search?keyword=399元1个的苹果是“皇帝的新衣”吗)
+1. [古巴首都哈瓦那传出爆炸声](https://so.toutiao.com/search?keyword=古巴首都哈瓦那传出爆炸声)
+1. [A股磨底战还要持续多久](https://so.toutiao.com/search?keyword=A股磨底战还要持续多久)
+1. [“再给我留一套”的王局长被免职](https://so.toutiao.com/search?keyword=“再给我留一套”的王局长被免职)
+1. [美媒称美对古巴无进一步行动计划](https://so.toutiao.com/search?keyword=美媒称美对古巴无进一步行动计划)
+1. [食物中毒让于和伟与长征战士有了通感](https://so.toutiao.com/search?keyword=食物中毒让于和伟与长征战士有了通感)
+1. [官方通报企业1.8亿盘活烂尾楼被卡](https://so.toutiao.com/search?keyword=官方通报企业1.8亿盘活烂尾楼被卡)
+1. [特朗普在海湖庄园下令打击古巴](https://so.toutiao.com/search?keyword=特朗普在海湖庄园下令打击古巴)
+1. [多地明确医保缴费最低年限](https://so.toutiao.com/search?keyword=多地明确医保缴费最低年限)
+1. [曝内娱大部分明星都接不到剧本](https://so.toutiao.com/search?keyword=曝内娱大部分明星都接不到剧本)
+1. [美方被曝要求古巴领导人流亡土耳其](https://so.toutiao.com/search?keyword=美方被曝要求古巴领导人流亡土耳其)
+1. [伊朗谴责美国侵略古巴](https://so.toutiao.com/search?keyword=伊朗谴责美国侵略古巴)
+1. [媒体：若芯片恶法落地美将付出代价](https://so.toutiao.com/search?keyword=媒体：若芯片恶法落地美将付出代价)
+1. [在古巴华人：基本未听到打击声音](https://so.toutiao.com/search?keyword=在古巴华人：基本未听到打击声音)
+1. [电视剧《美顺与长生》今日播出](https://so.toutiao.com/search?keyword=电视剧《美顺与长生》今日播出)
+1. [美军22架加油机扑向佛罗里达有何意图](https://so.toutiao.com/search?keyword=美军22架加油机扑向佛罗里达有何意图)
+1. [美官员：美军并未进入古巴领空](https://so.toutiao.com/search?keyword=美官员：美军并未进入古巴领空)
+1. [网友堆雪人被邻居当杀人案报警](https://so.toutiao.com/search?keyword=网友堆雪人被邻居当杀人案报警)
+1. [巴哈马建议本国公民避免赴古巴旅行](https://so.toutiao.com/search?keyword=巴哈马建议本国公民避免赴古巴旅行)
+1. [古巴国家主席：不寻求但也不怕战争](https://so.toutiao.com/search?keyword=古巴国家主席：不寻求但也不怕战争)
+1. [最帅保洁大叔和高伟光同登时尚杂志](https://so.toutiao.com/search?keyword=最帅保洁大叔和高伟光同登时尚杂志)
+1. [扬州一头待宰水牛街头狂奔撞伤路人](https://so.toutiao.com/search?keyword=扬州一头待宰水牛街头狂奔撞伤路人)
+1. [美国想对古巴动武是为挖矿发展AI吗](https://so.toutiao.com/search?keyword=美国想对古巴动武是为挖矿发展AI吗)
 1. [特朗普拒签芯片管制法案](https://so.toutiao.com/search?keyword=特朗普拒签芯片管制法案)
+1. [普京主动向欧洲示好有何意图](https://so.toutiao.com/search?keyword=普京主动向欧洲示好有何意图)
+1. [中科院原院士徐红星被查](https://so.toutiao.com/search?keyword=中科院原院士徐红星被查)
+1. [马尔代夫永久禁止以色列公民入境](https://so.toutiao.com/search?keyword=马尔代夫永久禁止以色列公民入境)
+1. [永信至诚推出安全防御方案](https://so.toutiao.com/search?keyword=永信至诚推出安全防御方案)
+1. [京沪高铁一站直达仅需4小时8分](https://so.toutiao.com/search?keyword=京沪高铁一站直达仅需4小时8分)
+1. [2027年1月起一批新规将正式施行](https://so.toutiao.com/search?keyword=2027年1月起一批新规将正式施行)
+1. [沪深A股换手率排行前40出炉](https://so.toutiao.com/search?keyword=沪深A股换手率排行前40出炉)
+1. [记者谈杨瀚森在开拓者的处境](https://so.toutiao.com/search?keyword=记者谈杨瀚森在开拓者的处境)
+1. [贾国龙旗下“天边羊多”首店停业](https://so.toutiao.com/search?keyword=贾国龙旗下“天边羊多”首店停业)
+1. [下肢水肿可能是身体发出的预警](https://so.toutiao.com/search?keyword=下肢水肿可能是身体发出的预警)
+1. [谁能先把智驾的盈利模式跑通](https://so.toutiao.com/search?keyword=谁能先把智驾的盈利模式跑通)
+1. [中方智库发布涉南海安全形势重要报告](https://so.toutiao.com/search?keyword=中方智库发布涉南海安全形势重要报告)
+1. [奶奶口嚼食物喂孙子传染幽门螺杆菌](https://so.toutiao.com/search?keyword=奶奶口嚼食物喂孙子传染幽门螺杆菌)
+1. [男子跑马拉松中途上厕所狂追夺冠](https://so.toutiao.com/search?keyword=男子跑马拉松中途上厕所狂追夺冠)
+1. [中方敦促美停止将经贸科技问题政治化](https://so.toutiao.com/search?keyword=中方敦促美停止将经贸科技问题政治化)
+1. [加共体对美国军事威胁古巴表示关切](https://so.toutiao.com/search?keyword=加共体对美国军事威胁古巴表示关切)
+1. [前11个月 高技术产业引资同比增长26.5%](https://so.toutiao.com/search?keyword=前11个月%20高技术产业引资同比增长26.5%)
 1. [幽门螺杆菌致癌量排第一](https://so.toutiao.com/search?keyword=幽门螺杆菌致癌量排第一)
 1. [特朗普：美国有机会“解放古巴”](https://so.toutiao.com/search?keyword=特朗普：美国有机会“解放古巴”)
 1. [金价大幅回落 水贝柜台前人挤人](https://so.toutiao.com/search?keyword=金价大幅回落%20水贝柜台前人挤人)
@@ -38,7 +85,6 @@
 1. [西安城墙没有老砖？不实](https://so.toutiao.com/search?keyword=西安城墙没有老砖？不实)
 1. [荷兰为何反对美升级对华芯片禁令](https://so.toutiao.com/search?keyword=荷兰为何反对美升级对华芯片禁令)
 1. [萨伊契奇当选塞尔维亚总统](https://so.toutiao.com/search?keyword=萨伊契奇当选塞尔维亚总统)
-1. [古巴国家主席：不寻求但也不怕战争](https://so.toutiao.com/search?keyword=古巴国家主席：不寻求但也不怕战争)
 1. [查干湖冬捕70万斤渔获走上全国餐桌](https://so.toutiao.com/search?keyword=查干湖冬捕70万斤渔获走上全国餐桌)
 1. [王楚钦谈国乒新生代力量](https://so.toutiao.com/search?keyword=王楚钦谈国乒新生代力量)
 1. [美国为何60年来极限施压古巴](https://so.toutiao.com/search?keyword=美国为何60年来极限施压古巴)
@@ -147,7 +193,7 @@
 ## 知乎热门话题
 
 <!-- BEGIN ZHIHUQUESTIONS -->
-<!-- 最后更新时间 Mon Dec 28 2026 09:49:44 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 28 2026 17:01:05 GMT+0800 (China Standard Time) -->
 
 <!-- END ZHIHUQUESTIONS -->
 
@@ -156,7 +202,7 @@
 ## 知乎热门视频
 
 <!-- BEGIN ZHIHUVIDEO -->
-<!-- 最后更新时间 Mon Dec 28 2026 09:49:44 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 28 2026 17:01:05 GMT+0800 (China Standard Time) -->
 
 <!-- END ZHIHUVIDEO -->
 
@@ -165,7 +211,58 @@
 ## 微博热搜
 
 <!-- BEGIN WEIBO -->
-<!-- 最后更新时间 Mon Dec 28 2026 09:49:44 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 28 2026 17:01:05 GMT+0800 (China Standard Time) -->
+1. [大国外交2026](https://s.weibo.com//weibo?q=%23%E5%A4%A7%E5%9B%BD%E5%A4%96%E4%BA%A42026%23&Refer=new_time)
+1. [美国打击古巴](https://s.weibo.com//weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23&t=31&band_rank=1&Refer=top)
+1. [青稚成立新公司](https://s.weibo.com//weibo?q=%23%E9%9D%92%E7%A8%9A%E6%88%90%E7%AB%8B%E6%96%B0%E5%85%AC%E5%8F%B8%23&t=31&band_rank=2&Refer=top)
+1. [视频回顾2026十大新闻](https://s.weibo.com//weibo?q=%23%E8%A7%86%E9%A2%91%E5%9B%9E%E9%A1%BE2026%E5%8D%81%E5%A4%A7%E6%96%B0%E9%97%BB%23&t=31&band_rank=3&Refer=top)
+1. [美F35战机打击古巴](https://s.weibo.com//weibo?q=%23%E7%BE%8EF35%E6%88%98%E6%9C%BA%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23&t=31&band_rank=4&Refer=top)
+1. [GDP最终核实减少1306亿](https://s.weibo.com//weibo?q=%23GDP%E6%9C%80%E7%BB%88%E6%A0%B8%E5%AE%9E%E5%87%8F%E5%B0%911306%E4%BA%BF%23&t=31&band_rank=5&Refer=top)
+1. [警方通报杭州延安路车祸](https://s.weibo.com//weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E6%9D%AD%E5%B7%9E%E5%BB%B6%E5%AE%89%E8%B7%AF%E8%BD%A6%E7%A5%B8%23&t=31&band_rank=6&Refer=top)
+1. [古巴首都响起爆炸声](https://s.weibo.com//weibo?q=%23%E5%8F%A4%E5%B7%B4%E9%A6%96%E9%83%BD%E5%93%8D%E8%B5%B7%E7%88%86%E7%82%B8%E5%A3%B0%23&t=31&band_rank=7&Refer=top)
+1. [男子为讨吉利在新房放烟花女儿气炸](https://s.weibo.com//weibo?q=%23%E7%94%B7%E5%AD%90%E4%B8%BA%E8%AE%A8%E5%90%89%E5%88%A9%E5%9C%A8%E6%96%B0%E6%88%BF%E6%94%BE%E7%83%9F%E8%8A%B1%E5%A5%B3%E5%84%BF%E6%B0%94%E7%82%B8%23&t=31&band_rank=8&Refer=top)
+1. [郑合惠子叫任宥纶老公](https://s.weibo.com//weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E5%8F%AB%E4%BB%BB%E5%AE%A5%E7%BA%B6%E8%80%81%E5%85%AC%23&t=31&band_rank=9&Refer=top)
+1. [紫色大丽花价值观](https://s.weibo.com//weibo?q=%23%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E4%BB%B7%E5%80%BC%E8%A7%82%23&t=31&band_rank=10&Refer=top)
+1. [宁波地铁](https://s.weibo.com//weibo?q=%E5%AE%81%E6%B3%A2%E5%9C%B0%E9%93%81&t=31&band_rank=11&Refer=top)
+1. [杭州二中](https://s.weibo.com//weibo?q=%E6%9D%AD%E5%B7%9E%E4%BA%8C%E4%B8%AD&t=31&band_rank=12&Refer=top)
+1. [女子3个月不交物业费怼哑物业](https://s.weibo.com//weibo?q=%E5%A5%B3%E5%AD%903%E4%B8%AA%E6%9C%88%E4%B8%8D%E4%BA%A4%E7%89%A9%E4%B8%9A%E8%B4%B9%E6%80%BC%E5%93%91%E7%89%A9%E4%B8%9A&t=31&band_rank=13&Refer=top)
+1. [特朗普发布被打击的古巴目标照片](https://s.weibo.com//weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E5%B8%83%E8%A2%AB%E6%89%93%E5%87%BB%E7%9A%84%E5%8F%A4%E5%B7%B4%E7%9B%AE%E6%A0%87%E7%85%A7%E7%89%87%23&t=31&band_rank=14&Refer=top)
+1. [王楚然18岁对比28岁](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B618%E5%B2%81%E5%AF%B9%E6%AF%9428%E5%B2%81%23&t=31&band_rank=15&Refer=top)
+1. [米津玄师疑似发表不当言论](https://s.weibo.com//weibo?q=%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%88%E7%96%91%E4%BC%BC%E5%8F%91%E8%A1%A8%E4%B8%8D%E5%BD%93%E8%A8%80%E8%AE%BA&t=31&band_rank=16&Refer=top)
+1. [文王被指辱女](https://s.weibo.com//weibo?q=%23%E6%96%87%E7%8E%8B%E8%A2%AB%E6%8C%87%E8%BE%B1%E5%A5%B3%23&t=31&band_rank=17&Refer=top)
+1. [杭州延安路车祸有人员受伤](https://s.weibo.com//weibo?q=%23%E6%9D%AD%E5%B7%9E%E5%BB%B6%E5%AE%89%E8%B7%AF%E8%BD%A6%E7%A5%B8%E6%9C%89%E4%BA%BA%E5%91%98%E5%8F%97%E4%BC%A4%23&t=31&band_rank=18&Refer=top)
+1. [孙怡 吴宜泽](https://s.weibo.com//weibo?q=%E5%AD%99%E6%80%A1%20%E5%90%B4%E5%AE%9C%E6%B3%BD&t=31&band_rank=19&Refer=top)
+1. [DeepSeek研究员称不能大睡](https://s.weibo.com//weibo?q=DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%E7%A7%B0%E4%B8%8D%E8%83%BD%E5%A4%A7%E7%9D%A1&t=31&band_rank=20&Refer=top)
+1. [儿子瞒父母攒五年买45平二手房](https://s.weibo.com//weibo?q=%E5%84%BF%E5%AD%90%E7%9E%92%E7%88%B6%E6%AF%8D%E6%94%92%E4%BA%94%E5%B9%B4%E4%B9%B045%E5%B9%B3%E4%BA%8C%E6%89%8B%E6%88%BF&t=31&band_rank=21&Refer=top)
+1. [许飞 退群](https://s.weibo.com//weibo?q=%E8%AE%B8%E9%A3%9E%20%E9%80%80%E7%BE%A4&t=31&band_rank=22&Refer=top)
+1. [东方跨年第三波阵容](https://s.weibo.com//weibo?q=%23%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E7%AC%AC%E4%B8%89%E6%B3%A2%E9%98%B5%E5%AE%B9%23&t=31&band_rank=23&Refer=top)
+1. [千万别穿珊瑚绒睡衣做饭了](https://s.weibo.com//weibo?q=%23%E5%8D%83%E4%B8%87%E5%88%AB%E7%A9%BF%E7%8F%8A%E7%91%9A%E7%BB%92%E7%9D%A1%E8%A1%A3%E5%81%9A%E9%A5%AD%E4%BA%86%23&t=31&band_rank=24&Refer=top)
+1. [男学生用球拍碰女老师头](https://s.weibo.com//weibo?q=%23%E7%94%B7%E5%AD%A6%E7%94%9F%E7%94%A8%E7%90%83%E6%8B%8D%E7%A2%B0%E5%A5%B3%E8%80%81%E5%B8%88%E5%A4%B4%23&t=31&band_rank=25&Refer=top)
+1. [刘浩存被提问哭了](https://s.weibo.com//weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E8%A2%AB%E6%8F%90%E9%97%AE%E5%93%AD%E4%BA%86%23&t=31&band_rank=26&Refer=top)
+1. [2026车内空间还能怎么变](https://s.weibo.com//weibo?q=%232026%E8%BD%A6%E5%86%85%E7%A9%BA%E9%97%B4%E8%BF%98%E8%83%BD%E6%80%8E%E4%B9%88%E5%8F%98%23&t=31&band_rank=27&Refer=top)
+1. [井柏然韩国人气](https://s.weibo.com//weibo?q=%23%E4%BA%95%E6%9F%8F%E7%84%B6%E9%9F%A9%E5%9B%BD%E4%BA%BA%E6%B0%94%23&t=31&band_rank=28&Refer=top)
+1. [A股成交1.13万亿](https://s.weibo.com//weibo?q=%23A%E8%82%A1%E6%88%90%E4%BA%A41.13%E4%B8%87%E4%BA%BF%23&t=31&band_rank=29&Refer=top)
+1. [武亮承认张雪峰光环流量谁都接不住](https://s.weibo.com//weibo?q=%23%E6%AD%A6%E4%BA%AE%E6%89%BF%E8%AE%A4%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%89%E7%8E%AF%E6%B5%81%E9%87%8F%E8%B0%81%E9%83%BD%E6%8E%A5%E4%B8%8D%E4%BD%8F%23&t=31&band_rank=30&Refer=top)
+1. [奉劝大家旧车千万不要卖](https://s.weibo.com//weibo?q=%23%E5%A5%89%E5%8A%9D%E5%A4%A7%E5%AE%B6%E6%97%A7%E8%BD%A6%E5%8D%83%E4%B8%87%E4%B8%8D%E8%A6%81%E5%8D%96%23&t=31&band_rank=31&Refer=top)
+1. [微博之夜](https://s.weibo.com//weibo?q=%E5%BE%AE%E5%8D%9A%E4%B9%8B%E5%A4%9C&t=31&band_rank=32&Refer=top)
+1. [郑合惠子趴在任宥纶身上睡觉](https://s.weibo.com//weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E8%B6%B4%E5%9C%A8%E4%BB%BB%E5%AE%A5%E7%BA%B6%E8%BA%AB%E4%B8%8A%E7%9D%A1%E8%A7%89%23&t=31&band_rank=33&Refer=top)
+1. [米村拌饭涉罚站员工门店被差评](https://s.weibo.com//weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E6%B6%89%E7%BD%9A%E7%AB%99%E5%91%98%E5%B7%A5%E9%97%A8%E5%BA%97%E8%A2%AB%E5%B7%AE%E8%AF%84%23&t=31&band_rank=34&Refer=top)
+1. [孙怡直播吃方便面直接往嘴里倒](https://s.weibo.com//weibo?q=%23%E5%AD%99%E6%80%A1%E7%9B%B4%E6%92%AD%E5%90%83%E6%96%B9%E4%BE%BF%E9%9D%A2%E7%9B%B4%E6%8E%A5%E5%BE%80%E5%98%B4%E9%87%8C%E5%80%92%23&t=31&band_rank=35&Refer=top)
+1. [古巴不希望但也不惧怕战争](https://s.weibo.com//weibo?q=%23%E5%8F%A4%E5%B7%B4%E4%B8%8D%E5%B8%8C%E6%9C%9B%E4%BD%86%E4%B9%9F%E4%B8%8D%E6%83%A7%E6%80%95%E6%88%98%E4%BA%89%23&t=31&band_rank=36&Refer=top)
+1. [曝虞书欣丞磊合作秉灯游](https://s.weibo.com//weibo?q=%23%E6%9B%9D%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%B8%9E%E7%A3%8A%E5%90%88%E4%BD%9C%E7%A7%89%E7%81%AF%E6%B8%B8%23&t=31&band_rank=37&Refer=top)
+1. [赵冬苓 生子当如青稚](https://s.weibo.com//weibo?q=%E8%B5%B5%E5%86%AC%E8%8B%93%20%E7%94%9F%E5%AD%90%E5%BD%93%E5%A6%82%E9%9D%92%E7%A8%9A&t=31&band_rank=38&Refer=top)
+1. [孙权喜羊羊皮肤像敖隐](https://s.weibo.com//weibo?q=%E5%AD%99%E6%9D%83%E5%96%9C%E7%BE%8A%E7%BE%8A%E7%9A%AE%E8%82%A4%E5%83%8F%E6%95%96%E9%9A%90&t=31&band_rank=39&Refer=top)
+1. [美顺与长生](https://s.weibo.com//weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F&t=31&band_rank=40&Refer=top)
+1. [王者荣耀元旦12款皮肤](https://s.weibo.com//weibo?q=%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E5%85%83%E6%97%A612%E6%AC%BE%E7%9A%AE%E8%82%A4&t=31&band_rank=41&Refer=top)
+1. [于适回应舒淇刘雯刘浩存吴彦姝](https://s.weibo.com//weibo?q=%23%E4%BA%8E%E9%80%82%E5%9B%9E%E5%BA%94%E8%88%92%E6%B7%87%E5%88%98%E9%9B%AF%E5%88%98%E6%B5%A9%E5%AD%98%E5%90%B4%E5%BD%A6%E5%A7%9D%23&t=31&band_rank=42&Refer=top)
+1. [特朗普称古巴所有进攻性武器被摧毁](https://s.weibo.com//weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%A4%E5%B7%B4%E6%89%80%E6%9C%89%E8%BF%9B%E6%94%BB%E6%80%A7%E6%AD%A6%E5%99%A8%E8%A2%AB%E6%91%A7%E6%AF%81%23&t=31&band_rank=43&Refer=top)
+1. [92岁教授不去上海女儿找的养老院](https://s.weibo.com//weibo?q=92%E5%B2%81%E6%95%99%E6%8E%88%E4%B8%8D%E5%8E%BB%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%84%BF%E6%89%BE%E7%9A%84%E5%85%BB%E8%80%81%E9%99%A2&t=31&band_rank=44&Refer=top)
+1. [马斯克15年前称比亚迪不是竞争对手](https://s.weibo.com//weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B15%E5%B9%B4%E5%89%8D%E7%A7%B0%E6%AF%94%E4%BA%9A%E8%BF%AA%E4%B8%8D%E6%98%AF%E7%AB%9E%E4%BA%89%E5%AF%B9%E6%89%8B%23&t=31&band_rank=45&Refer=top)
+1. [王者懒羊羊特效](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E8%80%85%E6%87%92%E7%BE%8A%E7%BE%8A%E7%89%B9%E6%95%88%23&t=31&band_rank=46&Refer=top)
+1. [丹凤中学称已安排心理疏导](https://s.weibo.com//weibo?q=%23%E4%B8%B9%E5%87%A4%E4%B8%AD%E5%AD%A6%E7%A7%B0%E5%B7%B2%E5%AE%89%E6%8E%92%E5%BF%83%E7%90%86%E7%96%8F%E5%AF%BC%23&t=31&band_rank=47&Refer=top)
+1. [浙大成立天文学系康熙担任系主任](https://s.weibo.com//weibo?q=%23%E6%B5%99%E5%A4%A7%E6%88%90%E7%AB%8B%E5%A4%A9%E6%96%87%E5%AD%A6%E7%B3%BB%E5%BA%B7%E7%86%99%E6%8B%85%E4%BB%BB%E7%B3%BB%E4%B8%BB%E4%BB%BB%23&t=31&band_rank=48&Refer=top)
+1. [荣耀拍出的非遗电影感有多震撼](https://s.weibo.com//weibo?q=%23%E8%8D%A3%E8%80%80%E6%8B%8D%E5%87%BA%E7%9A%84%E9%9D%9E%E9%81%97%E7%94%B5%E5%BD%B1%E6%84%9F%E6%9C%89%E5%A4%9A%E9%9C%87%E6%92%BC%23&t=31&band_rank=49&Refer=top)
+1. [DeepSeek工程师称要转业](https://s.weibo.com//weibo?q=DeepSeek%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%A7%B0%E8%A6%81%E8%BD%AC%E4%B8%9A&t=31&band_rank=50&Refer=top)
 1. [总书记强调病树该拔就拔该伐就伐](https://s.weibo.com//weibo?q=%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BC%BA%E8%B0%83%E7%97%85%E6%A0%91%E8%AF%A5%E6%8B%94%E5%B0%B1%E6%8B%94%E8%AF%A5%E4%BC%90%E5%B0%B1%E4%BC%90%23&Refer=new_time)
 1. [特朗普拒签芯片管制法案](https://s.weibo.com//weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%23&t=31&band_rank=1&Refer=top)
 1. [我一会会会会会计的小李](https://s.weibo.com//weibo?q=%E6%88%91%E4%B8%80%E4%BC%9A%E4%BC%9A%E4%BC%9A%E4%BC%9A%E4%BC%9A%E8%AE%A1%E7%9A%84%E5%B0%8F%E6%9D%8E&t=31&band_rank=2&Refer=top)

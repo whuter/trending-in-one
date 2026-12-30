@@ -24,12 +24,60 @@
 ## 今日头条热搜
 
 <!-- BEGIN TOUTIAO -->
-<!-- 最后更新时间 Wed Dec 30 2026 08:00:50 GMT+0800 (China Standard Time) -->
-1. [2027年燃油车退出国补](https://so.toutiao.com/search?keyword=2027年燃油车退出国补)
+<!-- 最后更新时间 Wed Dec 30 2026 13:34:10 GMT+0800 (China Standard Time) -->
+1. [美国与古巴代表安理会上激烈交锋](https://so.toutiao.com/search?keyword=美国与古巴代表安理会上激烈交锋)
+1. [新人在海底捞花2.2万办40桌婚宴](https://so.toutiao.com/search?keyword=新人在海底捞花2.2万办40桌婚宴)
+1. [一图速览2027年“两新”政策](https://so.toutiao.com/search?keyword=一图速览2027年“两新”政策)
+1. [美国打古巴为什么日元先崩了](https://so.toutiao.com/search?keyword=美国打古巴为什么日元先崩了)
+1. [夫妻沉迷短剧互相猜疑双双就诊](https://so.toutiao.com/search?keyword=夫妻沉迷短剧互相猜疑双双就诊)
+1. [华为今年销售收入预计超1万亿](https://so.toutiao.com/search?keyword=华为今年销售收入预计超1万亿)
+1. [邵永灵：美国在安理会遭四常围剿](https://so.toutiao.com/search?keyword=邵永灵：美国在安理会遭四常围剿)
+1. [谁还在喝茅台](https://so.toutiao.com/search?keyword=谁还在喝茅台)
+1. [泽连斯基批俄支持古巴做法愚蠢至极](https://so.toutiao.com/search?keyword=泽连斯基批俄支持古巴做法愚蠢至极)
+1. [2027国补大换仓背后](https://so.toutiao.com/search?keyword=2027国补大换仓背后)
+1. [孙楠早年走穴为省钱睡大街](https://so.toutiao.com/search?keyword=孙楠早年走穴为省钱睡大街)
+1. [喝水越多伤肾越深？不实](https://so.toutiao.com/search?keyword=喝水越多伤肾越深？不实)
+1. [贾冰做饭视频提到了午餐肉](https://so.toutiao.com/search?keyword=贾冰做饭视频提到了午餐肉)
+1. [投喂孤独症老同学的摊主涨粉40余万](https://so.toutiao.com/search?keyword=投喂孤独症老同学的摊主涨粉40余万)
+1. [华为：全球AI关键供应资源争夺白热化](https://so.toutiao.com/search?keyword=华为：全球AI关键供应资源争夺白热化)
+1. [58岁女子每天练力量身材如少女](https://so.toutiao.com/search?keyword=58岁女子每天练力量身材如少女)
+1. [国台办：尽力满足台胞返乡需求](https://so.toutiao.com/search?keyword=国台办：尽力满足台胞返乡需求)
+1. [上海网约车的冰与火](https://so.toutiao.com/search?keyword=上海网约车的冰与火)
+1. [因毛巾递晚 印度部长扇警卫耳光](https://so.toutiao.com/search?keyword=因毛巾递晚%20印度部长扇警卫耳光)
+1. [国台办批台当局煽动两岸对立对抗](https://so.toutiao.com/search?keyword=国台办批台当局煽动两岸对立对抗)
+1. [2027年国补为啥没有了手机家电](https://so.toutiao.com/search?keyword=2027年国补为啥没有了手机家电)
+1. [银行卡没离手钱却被转走 责任谁担](https://so.toutiao.com/search?keyword=银行卡没离手钱却被转走%20责任谁担)
+1. [特朗普涉台表态让民进党“跌落悬崖”](https://so.toutiao.com/search?keyword=特朗普涉台表态让民进党“跌落悬崖”)
+1. [格力电器宣布家用冰箱十年免费包修](https://so.toutiao.com/search?keyword=格力电器宣布家用冰箱十年免费包修)
+1. [今天是屠呦呦96岁生日](https://so.toutiao.com/search?keyword=今天是屠呦呦96岁生日)
+1. [国台办：反对建交国同台湾地区官方往来](https://so.toutiao.com/search?keyword=国台办：反对建交国同台湾地区官方往来)
+1. [蓝营人士促卢秀燕提早宣布参选2028](https://so.toutiao.com/search?keyword=蓝营人士促卢秀燕提早宣布参选2028)
+1. [朱丹自曝身体出现警告](https://so.toutiao.com/search?keyword=朱丹自曝身体出现警告)
+1. [特朗普为何觉得对古巴行动能成功](https://so.toutiao.com/search?keyword=特朗普为何觉得对古巴行动能成功)
+1. [国台办：民进党政客毫无人性](https://so.toutiao.com/search?keyword=国台办：民进党政客毫无人性)
+1. [美媒晒库汤追三人合照](https://so.toutiao.com/search?keyword=美媒晒库汤追三人合照)
+1. [金正恩称对特朗普仍有“好感”](https://so.toutiao.com/search?keyword=金正恩称对特朗普仍有“好感”)
+1. [国台办回应台当局指责特朗普相关言论](https://so.toutiao.com/search?keyword=国台办回应台当局指责特朗普相关言论)
+1. [寒潮蓝警：局地降温超16℃](https://so.toutiao.com/search?keyword=寒潮蓝警：局地降温超16℃)
+1. [交警监督未戴头盔的骑行者抄写交规](https://so.toutiao.com/search?keyword=交警监督未戴头盔的骑行者抄写交规)
+1. [弗拉格39+11+10 独行侠扑灭热火](https://so.toutiao.com/search?keyword=弗拉格39+11+10%20独行侠扑灭热火)
+1. [国台办批台当局歪曲抹黑一国两制](https://so.toutiao.com/search?keyword=国台办批台当局歪曲抹黑一国两制)
+1. [国内金价回落 合肥金店需求升温](https://so.toutiao.com/search?keyword=国内金价回落%20合肥金店需求升温)
+1. [贵州茅台为何反复提及“全面向C”](https://so.toutiao.com/search?keyword=贵州茅台为何反复提及“全面向C”)
+1. [俄芬为何都在为导弹误入芬兰事件降温](https://so.toutiao.com/search?keyword=俄芬为何都在为导弹误入芬兰事件降温)
+1. [抗美援朝老兵被夸功臣回答这是应该的](https://so.toutiao.com/search?keyword=抗美援朝老兵被夸功臣回答这是应该的)
+1. [支付机构频遭网络攻击会影响普通人吗](https://so.toutiao.com/search?keyword=支付机构频遭网络攻击会影响普通人吗)
+1. [勇士新三巨头本季合计缺席53场](https://so.toutiao.com/search?keyword=勇士新三巨头本季合计缺席53场)
+1. [出现近事遗忘需警惕阿尔茨海默病](https://so.toutiao.com/search?keyword=出现近事遗忘需警惕阿尔茨海默病)
+1. [国台办：民进党当局应停止无理狡辩](https://so.toutiao.com/search?keyword=国台办：民进党当局应停止无理狡辩)
 1. [浓眉被交易至勇士](https://so.toutiao.com/search?keyword=浓眉被交易至勇士)
+1. [元旦到底什么意思](https://so.toutiao.com/search?keyword=元旦到底什么意思)
+1. [巴拿马航空30日将恢复往返古巴航班](https://so.toutiao.com/search?keyword=巴拿马航空30日将恢复往返古巴航班)
+1. [国台办：台当局妄图煽动两岸对立对抗](https://so.toutiao.com/search?keyword=国台办：台当局妄图煽动两岸对立对抗)
+1. [3家A股公司提示退市风险](https://so.toutiao.com/search?keyword=3家A股公司提示退市风险)
+1. [2027年燃油车退出国补](https://so.toutiao.com/search?keyword=2027年燃油车退出国补)
 1. [读懂中国外贸的两个超级角色](https://so.toutiao.com/search?keyword=读懂中国外贸的两个超级角色)
 1. [多家央国企股价跌入1元区 国资委出手](https://so.toutiao.com/search?keyword=多家央国企股价跌入1元区%20国资委出手)
-1. [58岁女子每天练力量身材如少女](https://so.toutiao.com/search?keyword=58岁女子每天练力量身材如少女)
 1. [美军会对古巴实施斩首行动吗](https://so.toutiao.com/search?keyword=美军会对古巴实施斩首行动吗)
 1. [人民日报评李乃文批一些演员不如AI](https://so.toutiao.com/search?keyword=人民日报评李乃文批一些演员不如AI)
 1. [魔术师：浓眉联手库里让勇士成热门](https://so.toutiao.com/search?keyword=魔术师：浓眉联手库里让勇士成热门)
@@ -41,11 +89,8 @@
 1. [被举报吃空饷小学教师已解除合同](https://so.toutiao.com/search?keyword=被举报吃空饷小学教师已解除合同)
 1. [中戏演员王大卫转行送外卖](https://so.toutiao.com/search?keyword=中戏演员王大卫转行送外卖)
 1. [美军空袭古巴想要得到什么结果](https://so.toutiao.com/search?keyword=美军空袭古巴想要得到什么结果)
-1. [孙楠早年走穴为省钱睡大街](https://so.toutiao.com/search?keyword=孙楠早年走穴为省钱睡大街)
-1. [因毛巾递晚 印度部长扇警卫耳光](https://so.toutiao.com/search?keyword=因毛巾递晚%20印度部长扇警卫耳光)
 1. [美国对古巴动武后下一步有何动作](https://so.toutiao.com/search?keyword=美国对古巴动武后下一步有何动作)
 1. [CBA常规赛新疆不敌江苏](https://so.toutiao.com/search?keyword=CBA常规赛新疆不敌江苏)
-1. [2027年国补为啥没有了手机家电](https://so.toutiao.com/search?keyword=2027年国补为啥没有了手机家电)
 1. [中国代表当场驳斥美方造谣抹黑](https://so.toutiao.com/search?keyword=中国代表当场驳斥美方造谣抹黑)
 1. [红薯身价超车厘子](https://so.toutiao.com/search?keyword=红薯身价超车厘子)
 1. [“元旦”到底什么意思](https://so.toutiao.com/search?keyword=“元旦”到底什么意思)
@@ -54,7 +99,6 @@
 1. [赖清德炮轰特朗普是假把式还是真翻脸](https://so.toutiao.com/search?keyword=赖清德炮轰特朗普是假把式还是真翻脸)
 1. [美股连续第二日收跌 AI交易再遭冲击](https://so.toutiao.com/search?keyword=美股连续第二日收跌%20AI交易再遭冲击)
 1. [寿命长短与喝酒有很大关系吗](https://so.toutiao.com/search?keyword=寿命长短与喝酒有很大关系吗)
-1. [3家A股公司提示退市风险](https://so.toutiao.com/search?keyword=3家A股公司提示退市风险)
 1. [美在联合国陷孤立 遭盟友和对手反对](https://so.toutiao.com/search?keyword=美在联合国陷孤立%20遭盟友和对手反对)
 1. [陈楚生遭开盒 违法人员被行拘](https://so.toutiao.com/search?keyword=陈楚生遭开盒%20违法人员被行拘)
 1. [完全不吃主食身体会发生什么](https://so.toutiao.com/search?keyword=完全不吃主食身体会发生什么)
@@ -125,7 +169,7 @@
 ## 知乎热门话题
 
 <!-- BEGIN ZHIHUQUESTIONS -->
-<!-- 最后更新时间 Wed Dec 30 2026 08:00:50 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Wed Dec 30 2026 13:34:10 GMT+0800 (China Standard Time) -->
 
 <!-- END ZHIHUQUESTIONS -->
 
@@ -134,7 +178,7 @@
 ## 知乎热门视频
 
 <!-- BEGIN ZHIHUVIDEO -->
-<!-- 最后更新时间 Wed Dec 30 2026 08:00:50 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Wed Dec 30 2026 13:34:10 GMT+0800 (China Standard Time) -->
 
 <!-- END ZHIHUVIDEO -->
 
@@ -143,7 +187,58 @@
 ## 微博热搜
 
 <!-- BEGIN WEIBO -->
-<!-- 最后更新时间 Wed Dec 30 2026 08:00:50 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Wed Dec 30 2026 13:34:10 GMT+0800 (China Standard Time) -->
+1. [习近平将发表二〇二七年新年贺词](https://s.weibo.com//weibo?q=%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%8F%91%E8%A1%A8%E4%BA%8C%E3%80%87%E4%BA%8C%E4%B8%83%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23&Refer=new_time)
+1. [中美日韩APP下载量排名变化](https://s.weibo.com//weibo?q=%E4%B8%AD%E7%BE%8E%E6%97%A5%E9%9F%A9APP%E4%B8%8B%E8%BD%BD%E9%87%8F%E6%8E%92%E5%90%8D%E5%8F%98%E5%8C%96&t=31&band_rank=1&Refer=top)
+1. [你能接受参加火锅婚宴吗](https://s.weibo.com//weibo?q=%23%E4%BD%A0%E8%83%BD%E6%8E%A5%E5%8F%97%E5%8F%82%E5%8A%A0%E7%81%AB%E9%94%85%E5%A9%9A%E5%AE%B4%E5%90%97%23&t=31&band_rank=2&Refer=top)
+1. [惠民红利激活年末消费市场](https://s.weibo.com//weibo?q=%23%E6%83%A0%E6%B0%91%E7%BA%A2%E5%88%A9%E6%BF%80%E6%B4%BB%E5%B9%B4%E6%9C%AB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%23&t=31&band_rank=3&Refer=top)
+1. [多国提醒民众备现金](https://s.weibo.com//weibo?q=%23%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%23&t=31&band_rank=4&Refer=top)
+1. [詹姆斯因浓眉拒绝勇士](https://s.weibo.com//weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E5%9B%A0%E6%B5%93%E7%9C%89%E6%8B%92%E7%BB%9D%E5%8B%87%E5%A3%AB%23&t=31&band_rank=5&Refer=top)
+1. [沈腾贾冰早就提醒金晨祸从口出](https://s.weibo.com//weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E5%86%B0%E6%97%A9%E5%B0%B1%E6%8F%90%E9%86%92%E9%87%91%E6%99%A8%E7%A5%B8%E4%BB%8E%E5%8F%A3%E5%87%BA%23&t=31&band_rank=6&Refer=top)
+1. [紫色大丽花](https://s.weibo.com//weibo?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1&t=31&band_rank=7&Refer=top)
+1. [全球程序员反击Anthropic](https://s.weibo.com//weibo?q=%23%E5%85%A8%E7%90%83%E7%A8%8B%E5%BA%8F%E5%91%98%E5%8F%8D%E5%87%BBAnthropic%23&t=31&band_rank=8&Refer=top)
+1. [差点以为星光大赏闯进来了路人](https://s.weibo.com//weibo?q=%E5%B7%AE%E7%82%B9%E4%BB%A5%E4%B8%BA%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%97%AF%E8%BF%9B%E6%9D%A5%E4%BA%86%E8%B7%AF%E4%BA%BA&t=31&band_rank=9&Refer=top)
+1. [美顺与长生](https://s.weibo.com//weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F&t=31&band_rank=10&Refer=top)
+1. [曝孙怡说吴宜泽比董子健好看多了](https://s.weibo.com//weibo?q=%23%E6%9B%9D%E5%AD%99%E6%80%A1%E8%AF%B4%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%AF%94%E8%91%A3%E5%AD%90%E5%81%A5%E5%A5%BD%E7%9C%8B%E5%A4%9A%E4%BA%86%23&t=31&band_rank=11&Refer=top)
+1. [鸿茅药酒67种药材](https://s.weibo.com//weibo?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%9267%E7%A7%8D%E8%8D%AF%E6%9D%90&t=31&band_rank=12&Refer=top)
+1. [演员袁某某被判赔补拍损失2489万](https://s.weibo.com//weibo?q=%23%E6%BC%94%E5%91%98%E8%A2%81%E6%9F%90%E6%9F%90%E8%A2%AB%E5%88%A4%E8%B5%94%E8%A1%A5%E6%8B%8D%E6%8D%9F%E5%A4%B12489%E4%B8%87%23&t=31&band_rank=13&Refer=top)
+1. [美图秀秀借35000还42000](https://s.weibo.com//weibo?q=%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80%E5%80%9F35000%E8%BF%9842000&t=31&band_rank=14&Refer=top)
+1. [CBX将不再是EXO成员](https://s.weibo.com//weibo?q=%23CBX%E5%B0%86%E4%B8%8D%E5%86%8D%E6%98%AFEXO%E6%88%90%E5%91%98%23&t=31&band_rank=15&Refer=top)
+1. [赵丽颖怎么帅成这样](https://s.weibo.com//weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E6%80%8E%E4%B9%88%E5%B8%85%E6%88%90%E8%BF%99%E6%A0%B7&t=31&band_rank=16&Refer=top)
+1. [鸿茅药酒官网疑似被黑](https://s.weibo.com//weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E7%96%91%E4%BC%BC%E8%A2%AB%E9%BB%91%23&t=31&band_rank=17&Refer=top)
+1. [贾冰切午餐肉 逐帧分析](https://s.weibo.com//weibo?q=%E8%B4%BE%E5%86%B0%E5%88%87%E5%8D%88%E9%A4%90%E8%82%89%20%E9%80%90%E5%B8%A7%E5%88%86%E6%9E%90&t=31&band_rank=18&Refer=top)
+1. [黄金](https://s.weibo.com//weibo?q=%E9%BB%84%E9%87%91&t=31&band_rank=19&Refer=top)
+1. [中国大姐28天闪婚美国低保老人](https://s.weibo.com//weibo?q=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%A7%9028%E5%A4%A9%E9%97%AA%E5%A9%9A%E7%BE%8E%E5%9B%BD%E4%BD%8E%E4%BF%9D%E8%80%81%E4%BA%BA&t=31&band_rank=20&Refer=top)
+1. [春节放假36天的老板说钱是赚不完的](https://s.weibo.com//weibo?q=%23%E6%98%A5%E8%8A%82%E6%94%BE%E5%81%8736%E5%A4%A9%E7%9A%84%E8%80%81%E6%9D%BF%E8%AF%B4%E9%92%B1%E6%98%AF%E8%B5%9A%E4%B8%8D%E5%AE%8C%E7%9A%84%23&t=31&band_rank=21&Refer=top)
+1. [马嘉祺新剧唱了快乐星球主题曲](https://s.weibo.com//weibo?q=%23%E9%A9%AC%E5%98%89%E7%A5%BA%E6%96%B0%E5%89%A7%E5%94%B1%E4%BA%86%E5%BF%AB%E4%B9%90%E6%98%9F%E7%90%83%E4%B8%BB%E9%A2%98%E6%9B%B2%23&t=31&band_rank=22&Refer=top)
+1. [华山欠债80亿 牛首山250亿](https://s.weibo.com//weibo?q=%E5%8D%8E%E5%B1%B1%E6%AC%A0%E5%80%BA80%E4%BA%BF%20%E7%89%9B%E9%A6%96%E5%B1%B1250%E4%BA%BF&t=31&band_rank=23&Refer=top)
+1. [四大癫公](https://s.weibo.com//weibo?q=%E5%9B%9B%E5%A4%A7%E7%99%AB%E5%85%AC&t=31&band_rank=24&Refer=top)
+1. [展翼三折叠一开好运自然来](https://s.weibo.com//weibo?q=%23%E5%B1%95%E7%BF%BC%E4%B8%89%E6%8A%98%E5%8F%A0%E4%B8%80%E5%BC%80%E5%A5%BD%E8%BF%90%E8%87%AA%E7%84%B6%E6%9D%A5%23&t=31&band_rank=25&Refer=top)
+1. [赵丽颖 嘉人](https://s.weibo.com//weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%20%E5%98%89%E4%BA%BA&t=31&band_rank=26&Refer=top)
+1. [于正吐槽娱乐圈四大癫公](https://s.weibo.com//weibo?q=%23%E4%BA%8E%E6%AD%A3%E5%90%90%E6%A7%BD%E5%A8%B1%E4%B9%90%E5%9C%88%E5%9B%9B%E5%A4%A7%E7%99%AB%E5%85%AC%23&t=31&band_rank=27&Refer=top)
+1. [男网友猥亵致55岁女子骨折被拘](https://s.weibo.com//weibo?q=%23%E7%94%B7%E7%BD%91%E5%8F%8B%E7%8C%A5%E4%BA%B5%E8%87%B455%E5%B2%81%E5%A5%B3%E5%AD%90%E9%AA%A8%E6%8A%98%E8%A2%AB%E6%8B%98%23&t=31&band_rank=28&Refer=top)
+1. [Token](https://s.weibo.com//weibo?q=Token&t=31&band_rank=29&Refer=top)
+1. [李现新剧警校生官宣](https://s.weibo.com//weibo?q=%23%E6%9D%8E%E7%8E%B0%E6%96%B0%E5%89%A7%E8%AD%A6%E6%A0%A1%E7%94%9F%E5%AE%98%E5%AE%A3%23&t=31&band_rank=30&Refer=top)
+1. [丁程鑫听到青稚名字的反应](https://s.weibo.com//weibo?q=%23%E4%B8%81%E7%A8%8B%E9%91%AB%E5%90%AC%E5%88%B0%E9%9D%92%E7%A8%9A%E5%90%8D%E5%AD%97%E7%9A%84%E5%8F%8D%E5%BA%94%23&t=31&band_rank=31&Refer=top)
+1. [十日终焉登总台2027年电视剧片单](https://s.weibo.com//weibo?q=%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89%E7%99%BB%E6%80%BB%E5%8F%B02027%E5%B9%B4%E7%94%B5%E8%A7%86%E5%89%A7%E7%89%87%E5%8D%95&t=31&band_rank=32&Refer=top)
+1. [张萌说感谢许飞那天没和自己计较](https://s.weibo.com//weibo?q=%23%E5%BC%A0%E8%90%8C%E8%AF%B4%E6%84%9F%E8%B0%A2%E8%AE%B8%E9%A3%9E%E9%82%A3%E5%A4%A9%E6%B2%A1%E5%92%8C%E8%87%AA%E5%B7%B1%E8%AE%A1%E8%BE%83%23&t=31&band_rank=33&Refer=top)
+1. [国补](https://s.weibo.com//weibo?q=%E5%9B%BD%E8%A1%A5&t=31&band_rank=34&Refer=top)
+1. [EXO解约时间线](https://s.weibo.com//weibo?q=%23EXO%E8%A7%A3%E7%BA%A6%E6%97%B6%E9%97%B4%E7%BA%BF%23&t=31&band_rank=35&Refer=top)
+1. [李现张婧仪肤色差](https://s.weibo.com//weibo?q=%23%E6%9D%8E%E7%8E%B0%E5%BC%A0%E5%A9%A7%E4%BB%AA%E8%82%A4%E8%89%B2%E5%B7%AE%23&t=31&band_rank=36&Refer=top)
+1. [曝马丁院士论文11285数据异常](https://s.weibo.com//weibo?q=%E6%9B%9D%E9%A9%AC%E4%B8%81%E9%99%A2%E5%A3%AB%E8%AE%BA%E6%96%8711285%E6%95%B0%E6%8D%AE%E5%BC%82%E5%B8%B8&t=31&band_rank=37&Refer=top)
+1. [华为2027年新年致辞](https://s.weibo.com//weibo?q=%23%E5%8D%8E%E4%B8%BA2027%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%9E%23&t=31&band_rank=38&Refer=top)
+1. [谁不想跟黄轩一样急头白脸演两集](https://s.weibo.com//weibo?q=%23%E8%B0%81%E4%B8%8D%E6%83%B3%E8%B7%9F%E9%BB%84%E8%BD%A9%E4%B8%80%E6%A0%B7%E6%80%A5%E5%A4%B4%E7%99%BD%E8%84%B8%E6%BC%94%E4%B8%A4%E9%9B%86%23&t=31&band_rank=39&Refer=top)
+1. [黄金保值神话破灭](https://s.weibo.com//weibo?q=%23%E9%BB%84%E9%87%91%E4%BF%9D%E5%80%BC%E7%A5%9E%E8%AF%9D%E7%A0%B4%E7%81%AD%23&t=31&band_rank=40&Refer=top)
+1. [陈星旭丞磊 互换男主](https://s.weibo.com//weibo?q=%E9%99%88%E6%98%9F%E6%97%AD%E4%B8%9E%E7%A3%8A%20%E4%BA%92%E6%8D%A2%E7%94%B7%E4%B8%BB&t=31&band_rank=41&Refer=top)
+1. [虞书欣挖藕挖到秦岚的腿](https://s.weibo.com//weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%8C%96%E8%97%95%E6%8C%96%E5%88%B0%E7%A7%A6%E5%B2%9A%E7%9A%84%E8%85%BF%23&t=31&band_rank=42&Refer=top)
+1. [日本人跑到合肥看羊羊女团](https://s.weibo.com//weibo?q=%E6%97%A5%E6%9C%AC%E4%BA%BA%E8%B7%91%E5%88%B0%E5%90%88%E8%82%A5%E7%9C%8B%E7%BE%8A%E7%BE%8A%E5%A5%B3%E5%9B%A2&t=31&band_rank=43&Refer=top)
+1. [黄立成说黄立行不会再复出了](https://s.weibo.com//weibo?q=%E9%BB%84%E7%AB%8B%E6%88%90%E8%AF%B4%E9%BB%84%E7%AB%8B%E8%A1%8C%E4%B8%8D%E4%BC%9A%E5%86%8D%E5%A4%8D%E5%87%BA%E4%BA%86&t=31&band_rank=44&Refer=top)
+1. [青稚输了比赛就这样倒在雕哥身上](https://s.weibo.com//weibo?q=%23%E9%9D%92%E7%A8%9A%E8%BE%93%E4%BA%86%E6%AF%94%E8%B5%9B%E5%B0%B1%E8%BF%99%E6%A0%B7%E5%80%92%E5%9C%A8%E9%9B%95%E5%93%A5%E8%BA%AB%E4%B8%8A%23&t=31&band_rank=45&Refer=top)
+1. [30岁夫妻沉迷短剧互相猜疑失眠](https://s.weibo.com//weibo?q=%2330%E5%B2%81%E5%A4%AB%E5%A6%BB%E6%B2%89%E8%BF%B7%E7%9F%AD%E5%89%A7%E4%BA%92%E7%9B%B8%E7%8C%9C%E7%96%91%E5%A4%B1%E7%9C%A0%23&t=31&band_rank=46&Refer=top)
+1. [刘浩存演技](https://s.weibo.com//weibo?q=%E5%88%98%E6%B5%A9%E5%AD%98%E6%BC%94%E6%8A%80&t=31&band_rank=47&Refer=top)
+1. [女子欠赌债找71岁智力残疾老人当老伴](https://s.weibo.com//weibo?q=%23%E5%A5%B3%E5%AD%90%E6%AC%A0%E8%B5%8C%E5%80%BA%E6%89%BE71%E5%B2%81%E6%99%BA%E5%8A%9B%E6%AE%8B%E7%96%BE%E8%80%81%E4%BA%BA%E5%BD%93%E8%80%81%E4%BC%B4%23&t=31&band_rank=48&Refer=top)
+1. [库里科尔事先不知格林被交易](https://s.weibo.com//weibo?q=%23%E5%BA%93%E9%87%8C%E7%A7%91%E5%B0%94%E4%BA%8B%E5%85%88%E4%B8%8D%E7%9F%A5%E6%A0%BC%E6%9E%97%E8%A2%AB%E4%BA%A4%E6%98%93%23&t=31&band_rank=49&Refer=top)
+1. [国内金饰克价一夜跌了25元](https://s.weibo.com//weibo?q=%23%E5%9B%BD%E5%86%85%E9%87%91%E9%A5%B0%E5%85%8B%E4%BB%B7%E4%B8%80%E5%A4%9C%E8%B7%8C%E4%BA%8625%E5%85%83%23&t=31&band_rank=50&Refer=top)
 1. [总书记强调防止新官不理旧账](https://s.weibo.com//weibo?q=%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BC%BA%E8%B0%83%E9%98%B2%E6%AD%A2%E6%96%B0%E5%AE%98%E4%B8%8D%E7%90%86%E6%97%A7%E8%B4%A6%23&Refer=new_time)
 1. [浓眉勇士](https://s.weibo.com//weibo?q=%23%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB%23&t=31&band_rank=1&Refer=top)
 1. [内娱拍不出的上位感AI短剧给了](https://s.weibo.com//weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23&t=31&band_rank=2&Refer=top)

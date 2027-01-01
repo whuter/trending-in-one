@@ -24,10 +24,59 @@
 ## 今日头条热搜
 
 <!-- BEGIN TOUTIAO -->
-<!-- 最后更新时间 Fri Jan 01 2027 11:25:04 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Fri Jan 01 2027 19:59:14 GMT+0800 (China Standard Time) -->
+1. [新年贺词里提到哪些事](https://so.toutiao.com/search?keyword=新年贺词里提到哪些事)
+1. [漠河-44.2℃云海奇观](https://so.toutiao.com/search?keyword=漠河-44.2℃云海奇观)
+1. [满怀热爱期许 追逐荣光梦想](https://so.toutiao.com/search?keyword=满怀热爱期许%20追逐荣光梦想)
+1. [126岁长寿奶奶作息表](https://so.toutiao.com/search?keyword=126岁长寿奶奶作息表)
+1. [国足终于不是养老院了](https://so.toutiao.com/search?keyword=国足终于不是养老院了)
+1. [美官员警告墨西哥海陆空突袭马上到](https://so.toutiao.com/search?keyword=美官员警告墨西哥海陆空突袭马上到)
+1. [美多架加油机被曝降落以色列](https://so.toutiao.com/search?keyword=美多架加油机被曝降落以色列)
+1. [中国最高薪本科专业已易主](https://so.toutiao.com/search?keyword=中国最高薪本科专业已易主)
+1. [比亚迪去年卖超460万辆](https://so.toutiao.com/search?keyword=比亚迪去年卖超460万辆)
+1. [哈梅内伊遇害更多内幕披露 亲信被查](https://so.toutiao.com/search?keyword=哈梅内伊遇害更多内幕披露%20亲信被查)
+1. [新年启新程 开篇先清朗](https://so.toutiao.com/search?keyword=新年启新程%20开篇先清朗)
+1. [沈腾贾玲时隔四年再合体](https://so.toutiao.com/search?keyword=沈腾贾玲时隔四年再合体)
+1. [马斯克现身特朗普新年派对](https://so.toutiao.com/search?keyword=马斯克现身特朗普新年派对)
+1. [2026年两岸关系：新突破新进展新成效](https://so.toutiao.com/search?keyword=2026年两岸关系：新突破新进展新成效)
+1. [129万抗癌针纳入医保后降价超100万](https://so.toutiao.com/search?keyword=129万抗癌针纳入医保后降价超100万)
+1. [吉利汽车集团2026年销量312万辆](https://so.toutiao.com/search?keyword=吉利汽车集团2026年销量312万辆)
+1. [潘晓婷两杆将2026打成2027](https://so.toutiao.com/search?keyword=潘晓婷两杆将2026打成2027)
+1. [英国世代禁烟法生效](https://so.toutiao.com/search?keyword=英国世代禁烟法生效)
+1. [跨年晚会纯AI零真人](https://so.toutiao.com/search?keyword=跨年晚会纯AI零真人)
+1. [闫妮张凌赫广州跨年合唱](https://so.toutiao.com/search?keyword=闫妮张凌赫广州跨年合唱)
+1. [特朗普称没听说伊朗多地爆炸](https://so.toutiao.com/search?keyword=特朗普称没听说伊朗多地爆炸)
+1. [蔚来乐道推出油转电政策](https://so.toutiao.com/search?keyword=蔚来乐道推出油转电政策)
+1. [微信官宣新功能](https://so.toutiao.com/search?keyword=微信官宣新功能)
+1. [中国大使点明美企图重演洗衣粉事件](https://so.toutiao.com/search?keyword=中国大使点明美企图重演洗衣粉事件)
+1. [专家提醒：糖尿病管理不止盯血糖](https://so.toutiao.com/search?keyword=专家提醒：糖尿病管理不止盯血糖)
+1. [蔡磊已近两年没尝过饭菜的味道](https://so.toutiao.com/search?keyword=蔡磊已近两年没尝过饭菜的味道)
+1. [满洲里上演中俄蒙万人跨年活动](https://so.toutiao.com/search?keyword=满洲里上演中俄蒙万人跨年活动)
+1. [黑龙江密山青山湖冬捕第一网太震撼](https://so.toutiao.com/search?keyword=黑龙江密山青山湖冬捕第一网太震撼)
+1. [邓超回应“舞台疯了”](https://so.toutiao.com/search?keyword=邓超回应“舞台疯了”)
+1. [泽连斯基新年致辞：乌发生巨大转变](https://so.toutiao.com/search?keyword=泽连斯基新年致辞：乌发生巨大转变)
+1. [军人家属证今起正式启用](https://so.toutiao.com/search?keyword=军人家属证今起正式启用)
+1. [青岛保时捷女销售连夺4年全国销冠](https://so.toutiao.com/search?keyword=青岛保时捷女销售连夺4年全国销冠)
+1. [七旬香港夫妇第一次到北京看升旗](https://so.toutiao.com/search?keyword=七旬香港夫妇第一次到北京看升旗)
+1. [周其仁谈沪网约车新规：避免只顾一头](https://so.toutiao.com/search?keyword=周其仁谈沪网约车新规：避免只顾一头)
+1. [美国为何撤回对长鑫科技的制裁](https://so.toutiao.com/search?keyword=美国为何撤回对长鑫科技的制裁)
+1. [塔县护边员新年心愿与国旗同升](https://so.toutiao.com/search?keyword=塔县护边员新年心愿与国旗同升)
+1. [机电商会反对美网联汽车安全法案成法](https://so.toutiao.com/search?keyword=机电商会反对美网联汽车安全法案成法)
+1. [糖尿病人吃过降糖药后要牢记这几点](https://so.toutiao.com/search?keyword=糖尿病人吃过降糖药后要牢记这几点)
+1. [找准人才培养供需适配改革着力点](https://so.toutiao.com/search?keyword=找准人才培养供需适配改革着力点)
+1. [跨年晚会镜头好真实](https://so.toutiao.com/search?keyword=跨年晚会镜头好真实)
+1. [四川126岁老人庆生六代同堂](https://so.toutiao.com/search?keyword=四川126岁老人庆生六代同堂)
+1. [8个养生小动作从头到脚都受益](https://so.toutiao.com/search?keyword=8个养生小动作从头到脚都受益)
+1. [五位世赛冠军登央视跨年晚会](https://so.toutiao.com/search?keyword=五位世赛冠军登央视跨年晚会)
+1. [江苏：适当提高城乡居民基础养老金](https://so.toutiao.com/search?keyword=江苏：适当提高城乡居民基础养老金)
+1. [美军在古巴近海部署海上基地](https://so.toutiao.com/search?keyword=美军在古巴近海部署海上基地)
+1. [在重庆跨年夜感受时尚与开放](https://so.toutiao.com/search?keyword=在重庆跨年夜感受时尚与开放)
+1. [沈梦辰追星成功抱到张凌赫](https://so.toutiao.com/search?keyword=沈梦辰追星成功抱到张凌赫)
+1. [车辆失控腾空坠落进收费站 无人受伤](https://so.toutiao.com/search?keyword=车辆失控腾空坠落进收费站%20无人受伤)
+1. [申雪赵宏博现身哈尔滨一公益冰场](https://so.toutiao.com/search?keyword=申雪赵宏博现身哈尔滨一公益冰场)
+1. [好好照顾自己从这6件小事开始](https://so.toutiao.com/search?keyword=好好照顾自己从这6件小事开始)
 1. [新年贺词金句来了](https://so.toutiao.com/search?keyword=新年贺词金句来了)
 1. [天安门放飞10000羽和平鸽](https://so.toutiao.com/search?keyword=天安门放飞10000羽和平鸽)
-1. [新年贺词里提到哪些事](https://so.toutiao.com/search?keyword=新年贺词里提到哪些事)
 1. [特斯拉第三代人形机器人亮相](https://so.toutiao.com/search?keyword=特斯拉第三代人形机器人亮相)
 1. [美俄乌法领导人新年致辞都说了啥](https://so.toutiao.com/search?keyword=美俄乌法领导人新年致辞都说了啥)
 1. [姑姑20年前旧衣被侄女穿火了](https://so.toutiao.com/search?keyword=姑姑20年前旧衣被侄女穿火了)
@@ -35,7 +84,6 @@
 1. [九江舰官宣舷号111](https://so.toutiao.com/search?keyword=九江舰官宣舷号111)
 1. [美国正式退出联合国教科文组织](https://so.toutiao.com/search?keyword=美国正式退出联合国教科文组织)
 1. [毛阿敏和1997年的刘欢隔空对唱](https://so.toutiao.com/search?keyword=毛阿敏和1997年的刘欢隔空对唱)
-1. [新年启新程 开篇先清朗](https://so.toutiao.com/search?keyword=新年启新程%20开篇先清朗)
 1. [法院裁定恒大地产集团破产](https://so.toutiao.com/search?keyword=法院裁定恒大地产集团破产)
 1. [陆毅女儿贝儿晒首场跨年晚会造型](https://so.toutiao.com/search?keyword=陆毅女儿贝儿晒首场跨年晚会造型)
 1. [特朗普大晒“成绩单”](https://so.toutiao.com/search?keyword=特朗普大晒“成绩单”)
@@ -61,7 +109,6 @@
 1. [普京新年感谢民众团结一致](https://so.toutiao.com/search?keyword=普京新年感谢民众团结一致)
 1. [2026小米汽车全年交付量超43万台](https://so.toutiao.com/search?keyword=2026小米汽车全年交付量超43万台)
 1. [跨年夜江苏徐州有多热闹](https://so.toutiao.com/search?keyword=跨年夜江苏徐州有多热闹)
-1. [军人家属证今起正式启用](https://so.toutiao.com/search?keyword=军人家属证今起正式启用)
 1. [俄乌再次进行大规模被扣押人员交换](https://so.toutiao.com/search?keyword=俄乌再次进行大规模被扣押人员交换)
 1. [胡明轩替补19分钟轰23分](https://so.toutiao.com/search?keyword=胡明轩替补19分钟轰23分)
 1. [哈尔滨冰雪大世界里的冬日浪漫](https://so.toutiao.com/search?keyword=哈尔滨冰雪大世界里的冬日浪漫)
@@ -156,7 +203,7 @@
 ## 知乎热门话题
 
 <!-- BEGIN ZHIHUQUESTIONS -->
-<!-- 最后更新时间 Fri Jan 01 2027 11:25:04 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Fri Jan 01 2027 19:59:14 GMT+0800 (China Standard Time) -->
 
 <!-- END ZHIHUQUESTIONS -->
 
@@ -165,7 +212,7 @@
 ## 知乎热门视频
 
 <!-- BEGIN ZHIHUVIDEO -->
-<!-- 最后更新时间 Fri Jan 01 2027 11:25:04 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Fri Jan 01 2027 19:59:14 GMT+0800 (China Standard Time) -->
 
 <!-- END ZHIHUVIDEO -->
 
@@ -174,9 +221,59 @@
 ## 微博热搜
 
 <!-- BEGIN WEIBO -->
-<!-- 最后更新时间 Fri Jan 01 2027 11:25:04 GMT+0800 (China Standard Time) -->
-1. [新年贺词这些话暖心又提气](https://s.weibo.com//weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E8%BF%99%E4%BA%9B%E8%AF%9D%E6%9A%96%E5%BF%83%E5%8F%88%E6%8F%90%E6%B0%94%23&Refer=new_time)
+<!-- 最后更新时间 Fri Jan 01 2027 19:59:14 GMT+0800 (China Standard Time) -->
+1. [时隔11年习主席再提人字之喻](https://s.weibo.com//weibo?q=%23%E6%97%B6%E9%9A%9411%E5%B9%B4%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%86%8D%E6%8F%90%E4%BA%BA%E5%AD%97%E4%B9%8B%E5%96%BB%23&Refer=new_time)
 1. [2027新年贺词](https://s.weibo.com//weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23&t=31&band_rank=1&Refer=top)
+1. [Gucci母公司一年扔15.7万个包和鞋](https://s.weibo.com//weibo?q=%23Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8%E4%B8%80%E5%B9%B4%E6%89%9415.7%E4%B8%87%E4%B8%AA%E5%8C%85%E5%92%8C%E9%9E%8B%23&t=31&band_rank=2&Refer=top)
+1. [2027万事可期](https://s.weibo.com//weibo?q=%232027%E4%B8%87%E4%BA%8B%E5%8F%AF%E6%9C%9F%23&t=31&band_rank=3&Refer=top)
+1. [80元一根手指羊年羊蹄美甲走红](https://s.weibo.com//weibo?q=%2380%E5%85%83%E4%B8%80%E6%A0%B9%E6%89%8B%E6%8C%87%E7%BE%8A%E5%B9%B4%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E8%B5%B0%E7%BA%A2%23&t=31&band_rank=4&Refer=top)
+1. [宝马召回近69万辆汽车](https://s.weibo.com//weibo?q=%23%E5%AE%9D%E9%A9%AC%E5%8F%AC%E5%9B%9E%E8%BF%9169%E4%B8%87%E8%BE%86%E6%B1%BD%E8%BD%A6%23&t=31&band_rank=5&Refer=top)
+1. [明日乐园](https://s.weibo.com//weibo?q=%E6%98%8E%E6%97%A5%E4%B9%90%E5%9B%AD&t=31&band_rank=6&Refer=top)
+1. [军人家属证正式启用](https://s.weibo.com//weibo?q=%23%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8%23&t=31&band_rank=7&Refer=top)
+1. [复联5](https://s.weibo.com//weibo?q=%E5%A4%8D%E8%81%945&t=31&band_rank=8&Refer=top)
+1. [带着热爱和期许一起奔赴2027年](https://s.weibo.com//weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027%E5%B9%B4%23&t=31&band_rank=9&Refer=top)
+1. [汉字的人是相互支撑的形状](https://s.weibo.com//weibo?q=%E6%B1%89%E5%AD%97%E7%9A%84%E4%BA%BA%E6%98%AF%E7%9B%B8%E4%BA%92%E6%94%AF%E6%92%91%E7%9A%84%E5%BD%A2%E7%8A%B6&t=31&band_rank=10&Refer=top)
+1. [港迪偶遇赵丽颖](https://s.weibo.com//weibo?q=%23%E6%B8%AF%E8%BF%AA%E5%81%B6%E9%81%87%E8%B5%B5%E4%B8%BD%E9%A2%96%23&t=31&band_rank=11&Refer=top)
+1. [张萌马天宇和好之后昭告天下](https://s.weibo.com//weibo?q=%23%E5%BC%A0%E8%90%8C%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%92%8C%E5%A5%BD%E4%B9%8B%E5%90%8E%E6%98%AD%E5%91%8A%E5%A4%A9%E4%B8%8B%23&t=31&band_rank=12&Refer=top)
+1. [一诺到底送了多少个皮肤](https://s.weibo.com//weibo?q=%23%E4%B8%80%E8%AF%BA%E5%88%B0%E5%BA%95%E9%80%81%E4%BA%86%E5%A4%9A%E5%B0%91%E4%B8%AA%E7%9A%AE%E8%82%A4%23&t=31&band_rank=13&Refer=top)
+1. [张一山方声明](https://s.weibo.com//weibo?q=%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%96%B9%E5%A3%B0%E6%98%8E&t=31&band_rank=14&Refer=top)
+1. [唐嫣说女儿上海话比自己还正宗](https://s.weibo.com//weibo?q=%23%E5%94%90%E5%AB%A3%E8%AF%B4%E5%A5%B3%E5%84%BF%E4%B8%8A%E6%B5%B7%E8%AF%9D%E6%AF%94%E8%87%AA%E5%B7%B1%E8%BF%98%E6%AD%A3%E5%AE%97%23&t=31&band_rank=15&Refer=top)
+1. [网红天蚕土豆挣钱后给妈妈买栋楼](https://s.weibo.com//weibo?q=%23%E7%BD%91%E7%BA%A2%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E6%8C%A3%E9%92%B1%E5%90%8E%E7%BB%99%E5%A6%88%E5%A6%88%E4%B9%B0%E6%A0%8B%E6%A5%BC%23&t=31&band_rank=16&Refer=top)
+1. [PEL迎来了后会友期大时代](https://s.weibo.com//weibo?q=%23PEL%E8%BF%8E%E6%9D%A5%E4%BA%86%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E6%97%B6%E4%BB%A3%23&t=31&band_rank=17&Refer=top)
+1. [国补上限五百旗舰降一千](https://s.weibo.com//weibo?q=%E5%9B%BD%E8%A1%A5%E4%B8%8A%E9%99%90%E4%BA%94%E7%99%BE%E6%97%97%E8%88%B0%E9%99%8D%E4%B8%80%E5%8D%83&t=31&band_rank=18&Refer=top)
+1. [2027全球股市推演](https://s.weibo.com//weibo?q=%232027%E5%85%A8%E7%90%83%E8%82%A1%E5%B8%82%E6%8E%A8%E6%BC%94%23&t=31&band_rank=19&Refer=top)
+1. [女子用紫甘蓝水煮出青蓝色虾](https://s.weibo.com//weibo?q=%23%E5%A5%B3%E5%AD%90%E7%94%A8%E7%B4%AB%E7%94%98%E8%93%9D%E6%B0%B4%E7%85%AE%E5%87%BA%E9%9D%92%E8%93%9D%E8%89%B2%E8%99%BE%23&t=31&band_rank=20&Refer=top)
+1. [2027有多个重要历史节点](https://s.weibo.com//weibo?q=%232027%E6%9C%89%E5%A4%9A%E4%B8%AA%E9%87%8D%E8%A6%81%E5%8E%86%E5%8F%B2%E8%8A%82%E7%82%B9%23&t=31&band_rank=21&Refer=top)
+1. [ksg春季赛首胜](https://s.weibo.com//weibo?q=%23ksg%E6%98%A5%E5%AD%A3%E8%B5%9B%E9%A6%96%E8%83%9C%23&t=31&band_rank=22&Refer=top)
+1. [张元英 金泰亨](https://s.weibo.com//weibo?q=%E5%BC%A0%E5%85%83%E8%8B%B1%20%E9%87%91%E6%B3%B0%E4%BA%A8&t=31&band_rank=23&Refer=top)
+1. [2027大湾区新年音乐会节目单](https://s.weibo.com//weibo?q=%232027%E5%A4%A7%E6%B9%BE%E5%8C%BA%E6%96%B0%E5%B9%B4%E9%9F%B3%E4%B9%90%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95%23&t=31&band_rank=24&Refer=top)
+1. [正午阳光2027片单](https://s.weibo.com//weibo?q=%23%E6%AD%A3%E5%8D%88%E9%98%B3%E5%85%892027%E7%89%87%E5%8D%95%23&t=31&band_rank=25&Refer=top)
+1. [贾玲说关晓彤还是年轻](https://s.weibo.com//weibo?q=%23%E8%B4%BE%E7%8E%B2%E8%AF%B4%E5%85%B3%E6%99%93%E5%BD%A4%E8%BF%98%E6%98%AF%E5%B9%B4%E8%BD%BB%23&t=31&band_rank=26&Refer=top)
+1. [杭州宝妈10分钟生下元旦宝宝](https://s.weibo.com//weibo?q=%23%E6%9D%AD%E5%B7%9E%E5%AE%9D%E5%A6%8810%E5%88%86%E9%92%9F%E7%94%9F%E4%B8%8B%E5%85%83%E6%97%A6%E5%AE%9D%E5%AE%9D%23&t=31&band_rank=27&Refer=top)
+1. [安徽卫视跨年主持人演员观众都是AI](https://s.weibo.com//weibo?q=%23%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI%23&t=31&band_rank=28&Refer=top)
+1. [青岛保时捷女销售连续4年夺销冠](https://s.weibo.com//weibo?q=%23%E9%9D%92%E5%B2%9B%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%94%AE%E8%BF%9E%E7%BB%AD4%E5%B9%B4%E5%A4%BA%E9%94%80%E5%86%A0%23&t=31&band_rank=29&Refer=top)
+1. [美国正在撤侨](https://s.weibo.com//weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%AD%A3%E5%9C%A8%E6%92%A4%E4%BE%A8%23&t=31&band_rank=30&Refer=top)
+1. [原来我一直都在无效省钱](https://s.weibo.com//weibo?q=%E5%8E%9F%E6%9D%A5%E6%88%91%E4%B8%80%E7%9B%B4%E9%83%BD%E5%9C%A8%E6%97%A0%E6%95%88%E7%9C%81%E9%92%B1&t=31&band_rank=31&Refer=top)
+1. [王安宇说反正综艺都和胡先煦在一块](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%E8%AF%B4%E5%8F%8D%E6%AD%A3%E7%BB%BC%E8%89%BA%E9%83%BD%E5%92%8C%E8%83%A1%E5%85%88%E7%85%A6%E5%9C%A8%E4%B8%80%E5%9D%97%23&t=31&band_rank=32&Refer=top)
+1. [张元英金泰亨绯闻时间线](https://s.weibo.com//weibo?q=%23%E5%BC%A0%E5%85%83%E8%8B%B1%E9%87%91%E6%B3%B0%E4%BA%A8%E7%BB%AF%E9%97%BB%E6%97%B6%E9%97%B4%E7%BA%BF%23&t=31&band_rank=33&Refer=top)
+1. [Angelababy 大家不要黑我](https://s.weibo.com//weibo?q=Angelababy%20%E5%A4%A7%E5%AE%B6%E4%B8%8D%E8%A6%81%E9%BB%91%E6%88%91&t=31&band_rank=34&Refer=top)
+1. [西安交警通报车辆冲撞收费车道](https://s.weibo.com//weibo?q=%23%E8%A5%BF%E5%AE%89%E4%BA%A4%E8%AD%A6%E9%80%9A%E6%8A%A5%E8%BD%A6%E8%BE%86%E5%86%B2%E6%92%9E%E6%94%B6%E8%B4%B9%E8%BD%A6%E9%81%93%23&t=31&band_rank=35&Refer=top)
+1. [宋亚轩到底几岁](https://s.weibo.com//weibo?q=%23%E5%AE%8B%E4%BA%9A%E8%BD%A9%E5%88%B0%E5%BA%95%E5%87%A0%E5%B2%81%23&t=31&band_rank=36&Refer=top)
+1. [汤晶媚工作室明涵孙怡](https://s.weibo.com//weibo?q=%23%E6%B1%A4%E6%99%B6%E5%AA%9A%E5%B7%A5%E4%BD%9C%E5%AE%A4%E6%98%8E%E6%B6%B5%E5%AD%99%E6%80%A1%23&t=31&band_rank=37&Refer=top)
+1. [哈利波特](https://s.weibo.com//weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9&t=31&band_rank=38&Refer=top)
+1. [吴宜泽父亲称人就有点不太舒服](https://s.weibo.com//weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E7%88%B6%E4%BA%B2%E7%A7%B0%E4%BA%BA%E5%B0%B1%E6%9C%89%E7%82%B9%E4%B8%8D%E5%A4%AA%E8%88%92%E6%9C%8D%23&t=31&band_rank=39&Refer=top)
+1. [黄思洋回应与ally分手](https://s.weibo.com//weibo?q=%23%E9%BB%84%E6%80%9D%E6%B4%8B%E5%9B%9E%E5%BA%94%E4%B8%8Eally%E5%88%86%E6%89%8B%23&t=31&band_rank=40&Refer=top)
+1. [专家解读酒店跨年爆火原因](https://s.weibo.com//weibo?q=%23%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BB%E9%85%92%E5%BA%97%E8%B7%A8%E5%B9%B4%E7%88%86%E7%81%AB%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=41&Refer=top)
+1. [张萌回复马天宇](https://s.weibo.com//weibo?q=%E5%BC%A0%E8%90%8C%E5%9B%9E%E5%A4%8D%E9%A9%AC%E5%A4%A9%E5%AE%87&t=31&band_rank=42&Refer=top)
+1. [孟子义请粉丝吃海底捞](https://s.weibo.com//weibo?q=%23%E5%AD%9F%E5%AD%90%E4%B9%89%E8%AF%B7%E7%B2%89%E4%B8%9D%E5%90%83%E6%B5%B7%E5%BA%95%E6%8D%9E%23&t=31&band_rank=43&Refer=top)
+1. [虞书欣说吃生腌大鹅林更新的反应](https://s.weibo.com//weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%AF%B4%E5%90%83%E7%94%9F%E8%85%8C%E5%A4%A7%E9%B9%85%E6%9E%97%E6%9B%B4%E6%96%B0%E7%9A%84%E5%8F%8D%E5%BA%94%23&t=31&band_rank=44&Refer=top)
+1. [斗鱼平台故障](https://s.weibo.com//weibo?q=%E6%96%97%E9%B1%BC%E5%B9%B3%E5%8F%B0%E6%95%85%E9%9A%9C&t=31&band_rank=45&Refer=top)
+1. [跨年夜上海酒店188888元](https://s.weibo.com//weibo?q=%E8%B7%A8%E5%B9%B4%E5%A4%9C%E4%B8%8A%E6%B5%B7%E9%85%92%E5%BA%97188888%E5%85%83&t=31&band_rank=46&Refer=top)
+1. [吉利汽车集团2026年销量312万辆](https://s.weibo.com//weibo?q=%E5%90%89%E5%88%A9%E6%B1%BD%E8%BD%A6%E9%9B%86%E5%9B%A22026%E5%B9%B4%E9%94%80%E9%87%8F312%E4%B8%87%E8%BE%86&t=31&band_rank=47&Refer=top)
+1. [白小纯和平精英梦男](https://s.weibo.com//weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E6%A2%A6%E7%94%B7%23&t=31&band_rank=48&Refer=top)
+1. [美国千万粉网红腹痛5年查不出病因](https://s.weibo.com//weibo?q=%E7%BE%8E%E5%9B%BD%E5%8D%83%E4%B8%87%E7%B2%89%E7%BD%91%E7%BA%A2%E8%85%B9%E7%97%9B5%E5%B9%B4%E6%9F%A5%E4%B8%8D%E5%87%BA%E7%97%85%E5%9B%A0&t=31&band_rank=49&Refer=top)
+1. [准考证号都完全相同顶替入编的谜团](https://s.weibo.com//weibo?q=%23%E5%87%86%E8%80%83%E8%AF%81%E5%8F%B7%E9%83%BD%E5%AE%8C%E5%85%A8%E7%9B%B8%E5%90%8C%E9%A1%B6%E6%9B%BF%E5%85%A5%E7%BC%96%E7%9A%84%E8%B0%9C%E5%9B%A2%23&t=31&band_rank=50&Refer=top)
+1. [新年贺词这些话暖心又提气](https://s.weibo.com//weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E8%BF%99%E4%BA%9B%E8%AF%9D%E6%9A%96%E5%BF%83%E5%8F%88%E6%8F%90%E6%B0%94%23&Refer=new_time)
 1. [跨年演唱会各卫视收视率](https://s.weibo.com//weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87%23&t=31&band_rank=2&Refer=top)
 1. [新年贺词温暖人心凝聚奋进力量](https://s.weibo.com//weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E6%B8%A9%E6%9A%96%E4%BA%BA%E5%BF%83%E5%87%9D%E8%81%9A%E5%A5%8B%E8%BF%9B%E5%8A%9B%E9%87%8F%23&t=31&band_rank=3&Refer=top)
 1. [车厘子自由了但不好吃了](https://s.weibo.com//weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86%23&t=31&band_rank=4&Refer=top)
